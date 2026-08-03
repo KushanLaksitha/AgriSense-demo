@@ -1,0 +1,29 @@
+# AgriSense - Python Kivy Mobile App
+# Core UI
+kivy==2.3.0
+kivymd==1.2.0
+
+# Database ORM (matches EER Diagram: User, UserProfile, Region, Crop,
+# ProductionRecord, MarketPrice, Prediction, Recommendation, Alert, Feedback)
+sqlalchemy==2.0.30
+
+# MySQL driver (pure Python - no compiler needed on Windows)
+pymysql==1.1.1
+cryptography==42.0.8
+
+# Security (password hashing - NFR 12: bcrypt, min 10 salt rounds)
+bcrypt==4.1.3
+
+# Data handling / ML integration (Price & Production models)
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.0
+
+# Charts inside the app (price/production forecast visualization)
+matplotlib==3.9.0
+
+# Packaging for Android (used later with buildozer)
+# buildozer==1.5.0
+
+# Utilities
+python-dotenv==1.0.1
